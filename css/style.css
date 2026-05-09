@@ -1,0 +1,305 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f7fb;
+    color:#111827;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#dbeafe;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero-image{
+    width:300px;
+    max-width:90%;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.hero h2{
+    font-size:45px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:15px;
+}
+
+.creators{
+    color:#6b7280;
+}
+
+/* BUTTON */
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:scale(1.05);
+}
+
+/* STATS */
+
+.stats{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:40px 20px;
+}
+
+.stat-box{
+    background:white;
+    width:250px;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.stat-box h2{
+    color:#2563eb;
+    font-size:40px;
+}
+
+/* FEATURES */
+
+.features{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:40px 20px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* COMPANY */
+
+.companies{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.logo-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:30px;
+    margin-top:30px;
+}
+
+.logo-container img{
+    width:100px;
+    transition:0.3s;
+}
+
+.logo-container img:hover{
+    transform:scale(1.1);
+}
+
+/* ABOUT */
+
+.about{
+    text-align:center;
+    padding:50px 20px;
+    max-width:900px;
+    margin:auto;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.testimonial-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.testimonial{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* CONTACT */
+
+.contact{
+    text-align:center;
+    padding:50px 20px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* JOBS */
+
+.jobs-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:40px 20px;
+}
+
+.job-card{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* FORMS */
+
+.form-container{
+    background:white;
+    width:400px;
+    max-width:90%;
+    margin:50px auto;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-container h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input,
+textarea{
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+/* SEARCH */
+
+.search-box{
+    text-align:center;
+    margin-top:30px;
+}
+
+.search-box input{
+    width:300px;
+    max-width:90%;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    nav{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+    }
+
+    nav a{
+        margin:8px 0;
+    }
+
+    .hero h2{
+        font-size:32px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .card,
+    .stat-box,
+    .testimonial,
+    .job-card{
+        width:90%;
+    }
+
+    .logo-container{
+        flex-direction:column;
+    }
+}

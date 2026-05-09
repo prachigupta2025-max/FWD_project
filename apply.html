@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>Campus Job Portal</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="company.html">Company</a>
+        <a href="login.html">Login</a>
+        <a href="apply.html">Apply</a>
+    </nav>
+
+</header>
+
+<div class="form-container">
+
+    <h2>Job Application Form</h2>
+
+    <form onsubmit="return submitApplication()">
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email" required>
+
+        <input type="text" placeholder="Skills" required>
+
+        <textarea placeholder="Why should we hire you?"></textarea>
+
+        <button type="submit">
+            Submit Application
+        </button>
+
+    </form>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
